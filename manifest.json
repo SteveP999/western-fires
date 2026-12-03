@@ -1,0 +1,10 @@
+{
+  "name": "Western Fires",
+  "short_name": "Western Fire",
+  "description": "Western Fires on Hello Texas Records",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090806",
+  "theme_color": "#d49a25",
+  "icons": []
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "western-fires-cassette-hearts",
+    "num": "01",
+    "title": "Cassette Hearts",
+    "artist": "Western Fires",
+    "album": "Singles",
+    "trackNumber": 1,
+    "albumOrder": 1,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "",
+    "audio": "",
+    "audioSrc": "",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": false,
+    "explicit": false,
+    "tags": [],
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
+  }
+]
